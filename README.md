@@ -171,7 +171,7 @@ client/
 | 8 | Deploy to Vercel + Supabase | ✅ Done |
 | Later | Broker-specific adapters (Fidelity, Vanguard, Webull) once we have real exports | |
 
-## Design decisions (interview notes)
+## Design decisions
 
 ### Rebalancer
 - **Engine is pure functions.** Business logic doesn't know about Express or Postgres, so it's tested quickly and reused anywhere, including in the browser for demo mode.
